@@ -1,6 +1,6 @@
 blank-0x
 
-networking → security
+networking and cybersecurity
 
 building:
 - tools
