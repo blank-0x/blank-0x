@@ -8,6 +8,6 @@ building:
 - analysis stuff
 
 projects:
-privacy-shield
-blackarch-fortress
+privacy-shield,
+blackarch-fortress,
 FileEncrypter.py
