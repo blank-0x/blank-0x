@@ -10,4 +10,4 @@ building:
 projects:
 privacy-shield
 blackarch-fortress
-file encryption tool
+FileEncrypter.py
