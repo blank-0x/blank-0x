@@ -1,8 +1,6 @@
 
-  blank-0x
-
-  networking and cybersecurity
-
+  blank-0x                                                                                                              
+  networking and cybersecurity                                                                                          
   building:
   - tools
   - hardened systems
@@ -16,5 +14,7 @@
 
   ---
 
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=blank-0x&show_icons=true&theme=dark&hide_border=tr
-  ue&count_private=true)
+  ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=blank-0x&theme=github_dark)
+
+  ![](https://img.shields.io/badge/focus-cybersecurity%20%26%20privacy-blue?style=flat-square)
+  ![](https://img.shields.io/badge/stack-python%20%7C%20kotlin%20%7C%20bash-lightgrey?style=flat-square)
